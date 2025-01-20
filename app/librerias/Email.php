@@ -10,10 +10,10 @@ class Email
 
     public function __construct()
     {
-        $this->smtpServer = "smtp.ionos.com";
-        $this->port = "587";
-        $this->username = "helpdesk@alegreconsultinggroup.com";
-        $this->password = "GpLgNstBHLrQ7!AXJ&2RzmRUhDij3&FZaKK";
+        $this->smtpServer = "";
+        $this->port = "";
+        $this->username = "";
+        $this->password = "";
     }
 
     private function sendCommand($command, $expectedResponse)
