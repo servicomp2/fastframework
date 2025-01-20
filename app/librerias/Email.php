@@ -10,10 +10,10 @@ class Email
 
     public function __construct()
     {
-        $this->smtpServer = "";
-        $this->port = "";
-        $this->username = "";
-        $this->password = "";
+        $this->smtpServer = ""; //Servidor del SMTP
+        $this->port = ""; //Puerto de salida
+        $this->username = ""; //Usuario = correo electrónico
+        $this->password = ""; //Clave del correo electrónico
     }
 
     private function sendCommand($command, $expectedResponse)
