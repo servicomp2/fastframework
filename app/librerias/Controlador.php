@@ -30,7 +30,10 @@ class Controlador
             throw new Exception("Error 404: La vista '{$vista}' no existe.");
         }
 
-        // Pasar los datos a la vista sin usar extract()
+        if(count($datos) > 0)
+        {
+            extract($datos, EXTR_PREFIX_SAME, 'acg_');
+        }
         require_once $rutaVista;
     }
 }
